@@ -1,4 +1,4 @@
-import signaturePad from "https://cdn.jsdelivr.net/npm/signature_pad@5.1.4/+esm";
+import signaturePad from "https://cdn.jsdelivr.net/npm/signature_pad@5.1.8/+esm";
 
 const kanjivgDir = "/kanjivg";
 let prevCanvasSize;
